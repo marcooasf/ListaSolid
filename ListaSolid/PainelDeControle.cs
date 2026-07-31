@@ -11,7 +11,7 @@ namespace ListaSolid
         public void ControleStatus(NaveEspacial nave)
         {
             Console.WriteLine($"Nome da nave: {nave.Nome}");
-            Console.WriteLine($"Combustível restante: {nave.Combustivel}");
+            Console.WriteLine($"Combustível restante: {nave.NivelCombustivel()}");
         }
     }
 }

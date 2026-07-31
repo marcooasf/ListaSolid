@@ -44,7 +44,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CentralDocas.cs" />
-    <Compile Include="ITeletrasportavel.cs" />
+    <Compile Include="ITeletransportavel.cs" />
     <Compile Include="NaveDeCarga.cs" />
     <Compile Include="NaveDeCombate.cs" />
     <Compile Include="NaveDeLuxo.cs" />

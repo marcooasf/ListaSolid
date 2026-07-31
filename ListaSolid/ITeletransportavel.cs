@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ListaSolid
 {
-    internal interface ITeletrasportavel
+    internal interface ITeletransportavel
     {
         void Teletransportar(string destino);
     }

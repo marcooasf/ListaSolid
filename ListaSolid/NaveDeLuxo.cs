@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ListaSolid
 {
-    internal class NaveDeLuxo : NaveEspacial, ITeletrasportavel
+    internal class NaveDeLuxo : NaveEspacial, ITeletransportavel
     {
         public NaveDeLuxo(string nome, int combustivel) : base(nome, combustivel)
         {

@@ -8,12 +8,12 @@ namespace ListaSolid
 {
     public abstract class NaveEspacial
     {
-        public string Nome { get; set; }
-        public int Combustivel { get; private set; }
+        public string Nome { get;  private set; }
+        private int Combustivel { get; set; }
 
         protected NaveEspacial(string nome, int combustivel)
         {
-            if (this.Nome != null)
+            if (string.IsNullOrEmpty(nome))
                 throw new ArgumentException("Nome inválido, tente novamente.");
             this.Nome = nome;
             this.Combustivel = combustivel;
@@ -23,19 +23,19 @@ namespace ListaSolid
         {
             if (litros <= 0 || litros > 100)
             {
-                throw new ArgumentException("Quantidade de combutivel inválida.");
+                throw new ArgumentException("Quantidade de combustível inválida.");
             }
-            else if (litros < 100)
+            else if (litros <= 100)
             {
-                this.Combustivel += litros;
+                this.Combustivel = Math.Min(this.Combustivel + litros, 100);
                 Console.WriteLine($"Quantidade de combustível da nave depois do abastecimento: {this.Combustivel}L");
             }
             
         }
 
-        public void NivelCombustivel()
+        public int NivelCombustivel()
         {
-            Console.WriteLine($"Quantidade de combustível da nave: {this.Combustivel}L");
+            return this.Combustivel;
         }
 
         public abstract string Decolar();
